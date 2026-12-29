@@ -108,7 +108,7 @@ body {
 
 .nav-links {
     display: flex;
-    gap: 35px;
+    gap: 18px;
     list-style: none;
 }
 
@@ -116,9 +116,14 @@ body {
     color: var(--text-white);
     text-decoration: none;
     font-weight: 500;
-    font-size: 1.05rem;
+    font-size: 0.98rem;
     position: relative;
     transition: color 0.3s ease;
+    white-space: nowrap;
+}
+
+.nav-links a[aria-current="page"] {
+    color: var(--accent-orange);
 }
 
 .nav-links a::after {
@@ -447,6 +452,15 @@ section {
     margin-top: 18px;
 }
 
+.highlight-times-3 {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.highlight-panel a {
+    color: var(--accent-orange);
+    font-weight: 700;
+}
+
 .time-chip {
     background: var(--primary-dark);
     border-radius: 14px;
@@ -535,12 +549,18 @@ section {
     text-align: left;
     font-weight: 800;
     color: var(--accent-orange);
+    white-space: nowrap;
 }
 
 .closed-note {
     margin-top: 14px;
     color: var(--text-gray);
     font-size: 0.95rem;
+}
+
+.closed-note a {
+    color: var(--accent-orange);
+    font-weight: 600;
 }
 
 .prose {
@@ -783,30 +803,7 @@ footer {
     color: white;
 }
 
-@media (max-width: 1024px) {
-    .nav-links {
-        gap: 20px;
-    }
-
-    .nav-links a {
-        font-size: 0.95rem;
-    }
-
-    .page-hero-grid,
-    .branches,
-    .values-grid,
-    .related-grid,
-    .highlight-times {
-        grid-template-columns: 1fr;
-    }
-
-    .hero-photo {
-        max-width: 420px;
-        margin: 0 auto;
-    }
-}
-
-@media (max-width: 768px) {
+@media (max-width: 1100px) {
     .nav-links {
         display: none;
         position: absolute;
@@ -828,6 +825,22 @@ footer {
         display: block;
     }
 
+    .page-hero-grid,
+    .branches,
+    .values-grid,
+    .related-grid,
+    .highlight-times,
+    .highlight-times-3 {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-photo {
+        max-width: 420px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
     .page-title {
         font-size: 2.15rem;
     }

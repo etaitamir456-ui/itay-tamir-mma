@@ -3,20 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>לוח אימונים שבועי | MMA בגבעתיים ורמת גן | Team Tamir MMA</title>
-    <meta name="description" content="לוח האימונים השבועי של Team Tamir MMA לילדים, נוער ובוגרים. סניף שדה בוקר 14 בגבעתיים ואולם מרום נווה ברמת גן.">
+    <title>לוח אימונים שבועי | MMA בגבעתיים, רמת גן והרצליה | Team Tamir MMA</title>
+    <meta name="description" content="לוח האימונים השבועי של Team Tamir MMA לילדים, נוער, בוגרים וקבוצת נשים. שדה בוקר 14 בגבעתיים, מרום נווה ברמת גן ומרכז נינה בהרצליה.">
     <meta name="author" content="איתי תמיר">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://teamtamirmma.com/schedule.html">
-    <meta property="og:title" content="לוח אימונים שבועי | MMA בגבעתיים ורמת גן | Team Tamir MMA">
-    <meta property="og:description" content="לוח האימונים השבועי של Team Tamir MMA לילדים, נוער ובוגרים. סניף שדה בוקר 14 בגבעתיים ואולם מרום נווה ברמת גן.">
+    <meta property="og:title" content="לוח אימונים שבועי | MMA בגבעתיים, רמת גן והרצליה | Team Tamir MMA">
+    <meta property="og:description" content="לוח האימונים השבועי של Team Tamir MMA לילדים, נוער, בוגרים וקבוצת נשים. שדה בוקר 14 בגבעתיים, מרום נווה ברמת גן ומרכז נינה בהרצליה.">
     <meta property="og:url" content="https://teamtamirmma.com/schedule.html">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="he_IL">
     <meta property="og:site_name" content="Team Tamir MMA">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="לוח אימונים שבועי | MMA בגבעתיים ורמת גן | Team Tamir MMA">
-    <meta name="twitter:description" content="לוח האימונים השבועי של Team Tamir MMA לילדים, נוער ובוגרים. סניף שדה בוקר 14 בגבעתיים ואולם מרום נווה ברמת גן.">
+    <meta name="twitter:title" content="לוח אימונים שבועי | MMA בגבעתיים, רמת גן והרצליה | Team Tamir MMA">
+    <meta name="twitter:description" content="לוח האימונים השבועי של Team Tamir MMA לילדים, נוער, בוגרים וקבוצת נשים. שדה בוקר 14 בגבעתיים, מרום נווה ברמת גן ומרכז נינה בהרצליה.">
     
     <!-- Schema.org Markup -->
     <script type="application/ld+json">
@@ -42,6 +42,10 @@
                 {
                     "@type": "City",
                     "name": "רמת גן"
+                },
+                {
+                    "@type": "City",
+                    "name": "הרצליה"
                 }
             ],
             "founder": {
@@ -56,6 +60,9 @@
                 },
                 {
                     "@id": "https://teamtamirmma.com/#ramat-gan"
+                },
+                {
+                    "@id": "https://teamtamirmma.com/#herzliya"
                 }
             ]
         },
@@ -162,6 +169,40 @@
                 "alternateName": "Etai Tamir",
                 "jobTitle": "מאמן ראשי"
             },
+            "parentOrganization": {
+                "@id": "https://teamtamirmma.com/#organization"
+            }
+        },
+        {
+            "@type": "SportsActivityLocation",
+            "@id": "https://teamtamirmma.com/#herzliya",
+            "name": "Team Tamir MMA — הרצליה",
+            "alternateName": "מרכז נינה הרצליה",
+            "description": "אימוני אגרוף תאילנדי של Team Tamir MMA במרכז נינה הרצליה, דוד אלרואי 1, נווה ישראל, הרצליה. ילדים, נוער ובוגרים בימי ראשון וחמישי.",
+            "url": "https://teamtamirmma.com/herzliya.html",
+            "telephone": "+972-58-567-0277",
+            "email": "etaitamir456@gmail.com",
+            "image": "https://teamtamirmma.com/logo.png",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "דוד אלרואי 1, נווה ישראל",
+                "addressLocality": "הרצליה",
+                "addressCountry": "IL"
+            },
+            "openingHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": [
+                        "Sunday",
+                        "Thursday"
+                    ],
+                    "opens": "18:00",
+                    "closes": "21:00"
+                }
+            ],
+            "sameAs": [
+                "https://www.instagram.com/itay_tamir.mma"
+            ],
             "parentOrganization": {
                 "@id": "https://teamtamirmma.com/#organization"
             }
@@ -563,7 +604,7 @@
 
         .nav-links {
             display: flex;
-            gap: 35px;
+            gap: 18px;
             list-style: none;
         }
 
@@ -571,9 +612,10 @@
             color: var(--text-white);
             text-decoration: none;
             font-weight: 500;
-            font-size: 1.05rem;
+            font-size: 0.98rem;
             position: relative;
             transition: color 0.3s ease;
+            white-space: nowrap;
         }
 
         .nav-links a::after {
@@ -935,6 +977,30 @@
             }
         }
 
+
+        @media (max-width: 1100px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                right: 0;
+                width: 100%;
+                background: rgba(15, 15, 15, 0.98);
+                flex-direction: column;
+                padding: 25px;
+                gap: 20px;
+                border-top: 1px solid rgba(255, 107, 53, 0.2);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+        }
+
         @media (max-width: 768px) {
             .urgency-banner {
                 font-size: 0.85rem;
@@ -1282,7 +1348,7 @@
         <div class="nav-container">
             <div class="logo-wrapper">
                 <a href="index.html" aria-label="חזרה לדף הבית">
-                    <img src="logo.png" alt="לוגו Team Tamir MMA, אומנויות לחימה בגבעתיים ורמת גן" class="logo">
+                    <img src="logo.png" alt="לוגו Team Tamir MMA, אומנויות לחימה בגבעתיים, רמת גן והרצליה" class="logo">
                 </a>
             </div>
             <ul class="nav-links">
@@ -1290,6 +1356,8 @@
                 <li><a href="index.html#faq">שאלות נפוצות</a></li>
                 <li><a href="index.html#about">המאמנים שלנו</a></li>
                 <li><a href="index.html#adults">לו״ז בוגרים</a></li>
+                <li><a href="herzliya.html">הרצליה</a></li>
+                <li><a href="muay-thai-women.html">אגרוף לנשים</a></li>
                 <li><a href="index.html#locations">מרכזי אימוני ילדים</a></li>
                 <li><a href="index.html#home">ראשי</a></li>
             </ul>
@@ -1332,7 +1400,11 @@
                     </div>
                 </div>
                 <div class="schedule-cell">
-                    <div class="empty-slot">-</div>
+                    <div class="session">
+                        <div class="session-type">נשים בלבד</div>
+                        <div class="session-info">19:00-20:00</div>
+                        <div class="session-info">גבעתיים</div>
+                    </div>
                 </div>
                 <div class="schedule-cell">
                     <div class="session">
@@ -1345,7 +1417,11 @@
                     <div class="empty-slot">-</div>
                 </div>
                 <div class="schedule-cell">
-                    <div class="empty-slot">-</div>
+                    <div class="session">
+                        <div class="session-type">נשים בלבד</div>
+                        <div class="session-info">11:30-12:30</div>
+                        <div class="session-info">גבעתיים</div>
+                    </div>
                 </div>
 
                 <!-- Row 2 -->
@@ -1482,7 +1558,9 @@
         <div class="notes">
             <h3><i class="fas fa-info-circle"></i> הערות חשובות</h3>
             <ul>
-                <li>שני מקומות אימון: מרום נווה וגבעתיים</li>
+                <li>מקומות אימון: מרום נווה, גבעתיים ומרכז נינה בהרצליה</li>
+                <li>אגרוף תאילנדי לנשים בלבד: שלישי <span dir="ltr">19:00–20:00</span> ושישי <span dir="ltr">11:30–12:30</span> בגבעתיים</li>
+                <li>הרצליה, ימי ראשון וחמישי: ילדים ד׳–ז׳ <span dir="ltr">18:00–19:00</span>, נוער ח׳–י׳ <span dir="ltr">19:00–20:00</span>, בוגרים <span dir="ltr">20:00–21:00</span></li>
                 <li>אימונים פרטיים ניתן לתאם בשעות נוספות - צרו קשר</li>
                 <li>יש להגיע 10 דקות לפני תחילת האימון</li>
                 <li>נא להביא מגבת ובקבוק מים</li>
@@ -1505,7 +1583,7 @@
     <!-- Footer -->
     <footer>
         <div class="footer-logo-wrapper">
-            <img src="logo.png" alt="לוגו Team Tamir MMA, אומנויות לחימה בגבעתיים ורמת גן" class="footer-logo">
+            <img src="logo.png" alt="לוגו Team Tamir MMA, אומנויות לחימה בגבעתיים, רמת גן והרצליה" class="footer-logo">
         </div>
         <div class="social-links">
             <a href="https://www.instagram.com/itay_tamir.mma" target="_blank" aria-label="Instagram">
@@ -1526,8 +1604,9 @@
             <a href="muay-thai.html">אגרוף תאילנדי</a>
             <a href="bjj.html">ג'וג'יטסו ברזילאי</a>
             <a href="kids.html">ילדים ונוער</a>
+            <a href="herzliya.html">הרצליה</a>
         </nav>
-        <p class="footer-text">© 2025 Team Tamir MMA | כל הזכויות שמורות | גבעתיים ורמת גן, ישראל</p>
+        <p class="footer-text">© 2025 Team Tamir MMA | כל הזכויות שמורות | גבעתיים, רמת גן והרצליה, ישראל</p>
         <div class="footer-legal">
             <a href="/privacy">מדיניות פרטיות</a>
             <span>|</span>
