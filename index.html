@@ -561,51 +561,6 @@
             background-clip: text;
         }
 
-        /* Yellow, not orange — so the offer reads as separate from the CTA button
-           instead of merging into one block of brand colour */
-        .promo {
-            margin-bottom: 28px;
-            padding: 22px 26px;
-            border: 1px solid rgba(255, 214, 10, 0.45);
-            border-radius: 16px;
-            background: linear-gradient(135deg, rgba(255, 214, 10, 0.12), rgba(255, 107, 53, 0.08));
-            animation: fadeInUp 0.8s ease 0.9s both;
-        }
-
-        .promo-head {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            margin-bottom: 10px;
-            color: var(--accent-yellow);
-            font-size: 0.95rem;
-            font-weight: 700;
-            letter-spacing: 0.5px;
-        }
-
-        .promo-text {
-            font-size: 1.15rem;
-            line-height: 1.6;
-            color: var(--text-white);
-        }
-
-        /* Own bidi context so "150 ₪" is not reordered in the RTL paragraph */
-        .promo-text strong {
-            display: inline-block;
-            direction: ltr;
-            font-size: 1.55rem;
-            font-weight: 900;
-            color: var(--accent-yellow);
-            white-space: nowrap;
-        }
-
-        .promo-deadline {
-            margin-top: 10px;
-            font-size: 0.9rem;
-            font-weight: 600;
-            color: var(--text-gray);
-        }
-
         .cta-buttons {
             display: flex;
             gap: 20px;
@@ -1781,10 +1736,6 @@
                 padding-right: 0;
             }
 
-            .promo-head {
-                justify-content: center;
-            }
-
             .hero-stats {
                 justify-content: center;
             }
@@ -2221,7 +2172,6 @@
                 <li><a href="contact.html">צור קשר</a></li>
                 <li><a href="index.html#faq">שאלות נפוצות</a></li>
                 <li><a href="index.html#about">המאמנים שלנו</a></li>
-                <li><a href="index.html#adults">לו״ז בוגרים</a></li>
                 <li><a href="herzliya.html">הרצליה</a></li>
                 <li><a href="muay-thai-women.html">אגרוף לנשים</a></li>
                 <li><a href="index.html#locations">מרכזי אימוני ילדים</a></li>
@@ -2250,17 +2200,6 @@
                     הצעד הראשון הוא היחיד שקשה.
                     <strong>את השאר נעשה ביחד.</strong>
                 </p>
-                <!-- מבצע מיוחד — להסיר כשהמבצע מסתיים -->
-                <div class="promo">
-                    <div class="promo-head">
-                        <i class="fas fa-gift"></i>
-                        <span>מבצע מיוחד</span>
-                    </div>
-                    <p class="promo-text">
-                        כל מנוי חדש מקבל <strong>150 ₪</strong> מתנה לרכישת ציוד לחימה — כפפות, מגנים וכל מה שצריך כדי לעלות על המזרן.
-                    </p>
-                    <p class="promo-deadline">ההטבה לתקופה מוגבלת</p>
-                </div>
                 <div class="cta-buttons">
                     <a href="contact.html" class="cta-button cta-primary">
                         <i class="fas fa-arrow-left"></i>
@@ -2297,16 +2236,6 @@
             </div>
             <div class="training-grid">
                 <article class="training-card reveal">
-                    <div class="training-card-icon"><i class="fas fa-venus"></i></div>
-                    <h3>אגרוף תאילנדי לנשים</h3>
-                    <ul>
-                        <li>קבוצה לנשים בלבד</li>
-                        <li>שלישי <span class="ltr">19:00–20:00</span> ושישי <span class="ltr">11:30–12:30</span></li>
-                        <li>מתחילות מוזמנות, באווירה בטוחה ותומכת</li>
-                    </ul>
-                    <a class="program-more" href="muay-thai-women.html">לעמוד אגרוף תאילנדי לנשים</a>
-                </article>
-                <article class="training-card reveal">
                     <div class="training-card-icon"><i class="fas fa-hand-fist"></i></div>
                     <h3>אגרוף תאילנדי</h3>
                     <ul>
@@ -2327,6 +2256,16 @@
                     <a class="program-more" href="bjj.html">לעמוד ג'וג'יטסו וגם <span class="ltr">MMA</span></a>
                 </article>
                 <article class="training-card reveal">
+                    <div class="training-card-icon"><i class="fas fa-venus"></i></div>
+                    <h3>אגרוף תאילנדי לנשים</h3>
+                    <ul>
+                        <li>קבוצה לנשים בלבד</li>
+                        <li>שלישי <span class="ltr">19:00–20:00</span> ושישי <span class="ltr">11:30–12:30</span></li>
+                        <li>מתחילות מוזמנות, באווירה בטוחה ותומכת</li>
+                    </ul>
+                    <a class="program-more" href="muay-thai-women.html">לעמוד אגרוף תאילנדי לנשים</a>
+                </article>
+                <article class="training-card reveal">
                     <div class="training-card-icon"><i class="fas fa-child"></i></div>
                     <h3>ילדים ונוער</h3>
                     <ul>
@@ -2335,16 +2274,6 @@
                         <li>גבעתיים ורמת גן</li>
                     </ul>
                     <a class="program-more" href="kids.html">לעמוד חוג הילדים</a>
-                </article>
-                <article class="training-card reveal">
-                    <div class="training-card-icon"><i class="fas fa-map-marker-alt"></i></div>
-                    <h3>מרכז נינה הרצליה</h3>
-                    <ul>
-                        <li>ימי ראשון וחמישי</li>
-                        <li>ילדים, נוער ובוגרים</li>
-                        <li>דוד אלרואי 1, נווה ישראל</li>
-                    </ul>
-                    <a class="program-more" href="herzliya.html">לעמוד האימונים בהרצליה</a>
                 </article>
             </div>
         </div>
@@ -2359,31 +2288,11 @@
                 <p class="section-subtitle">מרכזים בגבעתיים, ברמת־גן ובהרצליה, עם לוח אימונים לכל שכבת גיל</p>
             </div>
 
-            <p class="schedule-label">לו״ז אימוני ילדים</p>
+            <p class="schedule-label">לו״ז אימונים</p>
 
             <div class="city-group">
                 <h3 class="city-name">גבעתיים</h3>
                 <div class="locations-grid">
-                    <article class="location-card reveal">
-                        <h4 class="location-name">בית ספר ברנר</h4>
-                        <p class="location-address">רחוב התע״ש 22</p>
-                        <span class="location-days">ימי שני וחמישי</span>
-                        <table class="location-schedule">
-                            <thead>
-                                <tr>
-                                    <th scope="col">שעות</th>
-                                    <th scope="col">גילאים</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr><td class="time">16:00–16:45</td><td class="ages">ד׳–ו׳</td></tr>
-                                <tr><td class="time">16:45–17:30</td><td class="ages">גנים</td></tr>
-                                <tr><td class="time">17:30–18:15</td><td class="ages">א׳–ג׳</td></tr>
-                                <tr><td class="time">18:30–19:30</td><td class="ages">ז׳–י׳</td></tr>
-                            </tbody>
-                        </table>
-                    </article>
-
                     <article class="location-card reveal">
                         <h4 class="location-name">מרכז קהילתי שדה בוקר</h4>
                         <p class="location-address">רחוב שדה בוקר 14</p>
@@ -2400,6 +2309,8 @@
                                 <tr><td class="time">16:45–17:30</td><td class="ages">גנים</td></tr>
                                 <tr><td class="time">17:30–18:15</td><td class="ages">א׳–ג׳</td></tr>
                                 <tr><td class="time">18:30–19:30</td><td class="ages">ז׳–י׳</td></tr>
+                                <tr><td class="time">19:30–20:30</td><td class="ages">ג'וג'יטסו</td></tr>
+                                <tr><td class="time">20:30–21:30</td><td class="ages">אגרוף תאילנדי</td></tr>
                             </tbody>
                         </table>
                     </article>
@@ -2425,6 +2336,7 @@
                                 <tr><td class="time">17:15–18:00</td><td class="ages">א׳–ג׳</td></tr>
                                 <tr><td class="time">18:00–19:00</td><td class="ages">ד׳–ו׳</td></tr>
                                 <tr><td class="time">19:00–20:00</td><td class="ages">ז׳–י׳</td></tr>
+                                <tr><td class="time">20:00–21:00</td><td class="ages">בוגרים</td></tr>
                             </tbody>
                         </table>
                     </article>
@@ -2455,112 +2367,6 @@
                     </article>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Adults Schedule Section -->
-    <section class="adults" id="adults">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-badge">בוגרים</div>
-                <h2 class="section-title">לו״ז אימוני <span>בוגרים</span></h2>
-                <p class="section-subtitle">שבוע אימונים מלא, כולל קבוצת נשים בלבד ומרכז נינה בהרצליה</p>
-            </div>
-
-            <div class="adults-venues">
-                <div class="venue venue-main">
-                    <span class="venue-tag">המרכז הראשי</span>
-                    <h3>רחוב שדה בוקר 14, גבעתיים</h3>
-                </div>
-                <div class="venue">
-                    <span class="venue-tag">אפשרות נוספת</span>
-                    <h3>אולם ספורט מרום נווה, רחוב חזון אי״ש 90, רמת־גן</h3>
-                </div>
-                <div class="venue">
-                    <span class="venue-tag">הרצליה</span>
-                    <h3>מרכז נינה, דוד אלרואי 1, נווה ישראל</h3>
-                </div>
-            </div>
-
-            <div class="table-scroll reveal">
-                <table class="adults-schedule">
-                    <thead>
-                        <tr>
-                            <th scope="col">יום</th>
-                            <th scope="col">שעות</th>
-                            <th scope="col">אימון</th>
-                            <th scope="col">מרכז</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td class="day">ראשון</td>
-                            <td class="time">18:30</td>
-                            <td class="type">סטרייקינג</td>
-                            <td class="place">רמת־גן</td>
-                        </tr>
-                        <tr>
-                            <td class="day">ראשון</td>
-                            <td class="time">20:00–21:00</td>
-                            <td class="type">בוגרים</td>
-                            <td class="place">הרצליה</td>
-                        </tr>
-                        <tr>
-                            <td class="day">שני</td>
-                            <td class="time">20:00</td>
-                            <td class="type">גראפלינג</td>
-                            <td class="place">גבעתיים</td>
-                        </tr>
-                        <tr>
-                            <td class="day">שלישי</td>
-                            <td class="time">19:00–20:00</td>
-                            <td class="type">אגרוף תאילנדי לנשים בלבד</td>
-                            <td class="place">גבעתיים</td>
-                        </tr>
-                        <tr>
-                            <td class="day">שלישי</td>
-                            <td class="time">20:00</td>
-                            <td class="type">MMA</td>
-                            <td class="place">גבעתיים</td>
-                        </tr>
-                        <tr>
-                            <td class="day">רביעי</td>
-                            <td class="time">20:00</td>
-                            <td class="type">MMA</td>
-                            <td class="place">רמת־גן</td>
-                        </tr>
-                        <tr>
-                            <td class="day">חמישי</td>
-                            <td class="time">20:00</td>
-                            <td class="type">סטרייקינג</td>
-                            <td class="place">גבעתיים</td>
-                        </tr>
-                        <tr>
-                            <td class="day">חמישי</td>
-                            <td class="time">20:00–21:00</td>
-                            <td class="type">בוגרים</td>
-                            <td class="place">הרצליה</td>
-                        </tr>
-                        <tr>
-                            <td class="day">שישי</td>
-                            <td class="time">11:30–12:30</td>
-                            <td class="type">אגרוף תאילנדי לנשים בלבד</td>
-                            <td class="place">גבעתיים</td>
-                        </tr>
-                        <tr>
-                            <td class="day">שישי</td>
-                            <td class="time">13:45</td>
-                            <td class="type">מזרן פתוח (אימון קרבות)</td>
-                            <td class="place">גבעתיים</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <p class="adults-note">
-                <i class="fas fa-info-circle"></i>
-                ניתן לחבר בין המרכזים ולבנות שבוע אימונים לפי ההעדפה של כל מתאמן.
-            </p>
         </div>
     </section>
 
