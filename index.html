@@ -10,7 +10,6 @@
     <link rel="canonical" href="https://teamtamirmma.com/">
     <meta property="og:title" content="MMA ואגרוף תאילנדי בגבעתיים, רמת גן והרצליה | Team Tamir MMA">
     <meta property="og:description" content="אימוני MMA, אגרוף תאילנדי, ג'וג'יטסו ואגרוף לנשים בטים תמיר. מרכזים בגבעתיים, רמת גן והרצליה, כולל אימונים למבוגרים וחוג לילדים. השארת פרטים לאימון ניסיון.">
-    <meta property="og:image" content="https://teamtamirmma.com/images/gallery/mma-adults-group-training-1.jpg">
     <meta property="og:url" content="https://teamtamirmma.com/">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="he_IL">
@@ -683,50 +682,11 @@
             100% { transform: rotate(360deg); }
         }
 
-        .hero-video-frame img {
+        .hero-video-frame iframe {
             width: 100%;
-            height: auto;
-            aspect-ratio: 16 / 10;
-            object-fit: cover;
-            object-position: center 42%;
+            aspect-ratio: 9/16;
+            border: none;
             display: block;
-        }
-
-        .photo-gallery {
-            background: var(--secondary-dark);
-        }
-
-        .photo-gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 14px;
-        }
-
-        .photo-gallery-grid button {
-            padding: 0;
-            border: 0;
-            background: none;
-            cursor: pointer;
-            border-radius: 16px;
-            overflow: hidden;
-            border: 1px solid rgba(255, 255, 255, 0.06);
-        }
-
-        .photo-gallery-grid img {
-            display: block;
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-            object-position: center 35%;
-        }
-
-        .photo-gallery-grid .wide {
-            grid-column: span 2;
-        }
-
-        .photo-gallery-grid .wide img {
-            height: 280px;
-            object-position: center 40%;
         }
 
         .video-decoration {
@@ -1785,8 +1745,8 @@
             }
 
             .hero-video-wrapper {
-                order: -1;
-                max-width: 100%;
+                order: 2;
+                max-width: 320px;
                 margin: 0 auto;
             }
 
@@ -1816,13 +1776,8 @@
                 grid-template-columns: 1fr;
             }
 
-            .gallery-grid,
-            .photo-gallery-grid {
+            .gallery-grid {
                 grid-template-columns: repeat(2, 1fr);
-            }
-
-            .photo-gallery-grid .wide {
-                grid-column: span 2;
             }
         }
 
@@ -1899,7 +1854,7 @@
             }
 
             .hero-video-wrapper {
-                max-width: 100%;
+                max-width: 280px;
             }
 
             .section-title {
@@ -2230,6 +2185,10 @@
 
     <!-- Hero Section -->
     <section class="hero" id="home">
+        <!-- Background Video -->
+        <video class="hero-bg-video" autoplay muted loop playsinline>
+            <source src="hero-bg.mp4" type="video/mp4">
+        </video>
         <div class="hero-container">
             <div class="hero-content">
                 <h1 class="hero-title">MMA ואגרוף תאילנדי <span>בגבעתיים, רמת גן והרצליה</span></h1>
@@ -2252,44 +2211,16 @@
                 <div class="video-decoration video-decoration-1"></div>
                 <div class="video-decoration video-decoration-2"></div>
                 <div class="hero-video-frame">
-                    <img src="images/gallery/mma-adults-group-training-1.jpg" alt="אימון MMA קבוצתי למבוגרים על המזרן בטים תמיר" width="1600" height="1067" fetchpriority="high">
+                    <iframe 
+                        id="youtube-player"
+                        src="https://www.youtube.com/embed/9-M6DwI-7Vo?enablejsapi=1&autoplay=1&mute=1&loop=1&playlist=9-M6DwI-7Vo&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1"
+                        allow="autoplay; encrypted-media"
+                        allowfullscreen>
+                    </iframe>
+                    <button class="sound-toggle muted" id="sound-toggle" title="הפעל סאונד">
+                        <i class="fas fa-volume-mute"></i>
+                    </button>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="photo-gallery" id="gallery">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-badge">מהאימונים</div>
-                <h2 class="section-title">תמונות <span>מהמזרן</span></h2>
-                <p class="section-subtitle">אימוני מבוגרים, נוער וילדים בטים תמיר.</p>
-            </div>
-            <div class="photo-gallery-grid">
-                <button type="button" class="wide" onclick="openLightbox('images/gallery/mma-adults-coach-demonstration-1.jpg')">
-                    <img src="images/gallery/mma-adults-coach-demonstration-1.jpg" alt="מאמן מדגים עמידת לחימה בקבוצת MMA למבוגרים בטים תמיר" width="1600" height="1067" loading="lazy">
-                </button>
-                <button type="button" onclick="openLightbox('images/gallery/muay-thai-adults-kick-1.jpg')">
-                    <img src="images/gallery/muay-thai-adults-kick-1.jpg" alt="תרגול בעיטות והגנה באימון אגרוף תאילנדי למבוגרים בטים תמיר" width="1067" height="1600" loading="lazy">
-                </button>
-                <button type="button" onclick="openLightbox('images/gallery/kids-mma-class-1.jpg')">
-                    <img src="images/gallery/kids-mma-class-1.jpg" alt="שיעור MMA לילדים עם מאמן בטים תמיר" width="1067" height="1600" loading="lazy">
-                </button>
-                <button type="button" onclick="openLightbox('images/gallery/mma-adults-grappling-1.jpg')">
-                    <img src="images/gallery/mma-adults-grappling-1.jpg" alt="תרגול על הקרקע באימון MMA למבוגרים בטים תמיר" width="1067" height="1600" loading="lazy">
-                </button>
-                <button type="button" onclick="openLightbox('images/gallery/kids-mma-sparring-1.jpg')">
-                    <img src="images/gallery/kids-mma-sparring-1.jpg" alt="ילדים מתאמנים בזוגות בשיעור MMA בטים תמיר" width="1067" height="1600" loading="lazy">
-                </button>
-                <button type="button" onclick="openLightbox('images/gallery/teens-muay-thai-sparring-1.jpg')">
-                    <img src="images/gallery/teens-muay-thai-sparring-1.jpg" alt="בני נוער מתרגלים בעיטות באימון אגרוף תאילנדי בטים תמיר" width="1067" height="1600" loading="lazy">
-                </button>
-                <button type="button" onclick="openLightbox('images/gallery/boxing-adults-sparring-1.jpg')">
-                    <img src="images/gallery/boxing-adults-sparring-1.jpg" alt="אימון אגרוף למבוגרים עם כפפות אגרוף בטים תמיר" width="1067" height="1600" loading="lazy">
-                </button>
-                <button type="button" onclick="openLightbox('images/gallery/kids-mma-grappling-1.jpg')">
-                    <img src="images/gallery/kids-mma-grappling-1.jpg" alt="תרגול היאבקות על הקרקע בחוג MMA לילדים בטים תמיר" width="1067" height="1600" loading="lazy">
-                </button>
             </div>
         </div>
     </section>
@@ -2692,6 +2623,47 @@
         // Add loading animation
         window.addEventListener('load', () => {
             document.body.style.opacity = '1';
+        });
+
+        // YouTube Sound Toggle
+        let player;
+        let isMuted = true;
+
+        // Load YouTube API
+        const tag = document.createElement('script');
+        tag.src = "https://www.youtube.com/iframe_api";
+        const firstScriptTag = document.getElementsByTagName('script')[0];
+        firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+        function onYouTubeIframeAPIReady() {
+            player = new YT.Player('youtube-player', {
+                events: {
+                    'onReady': onPlayerReady
+                }
+            });
+        }
+
+        function onPlayerReady(event) {
+            // Player is ready
+        }
+
+        document.getElementById('sound-toggle').addEventListener('click', function() {
+            if (player && player.isMuted) {
+                if (isMuted) {
+                    player.unMute();
+                    player.setVolume(100);
+                    this.classList.remove('muted');
+                    this.querySelector('i').className = 'fas fa-volume-up';
+                    this.title = 'השתק סאונד';
+                    isMuted = false;
+                } else {
+                    player.mute();
+                    this.classList.add('muted');
+                    this.querySelector('i').className = 'fas fa-volume-mute';
+                    this.title = 'הפעל סאונד';
+                    isMuted = true;
+                }
+            }
         });
 
         // Lightbox Functions
