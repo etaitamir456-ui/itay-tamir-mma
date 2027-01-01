@@ -326,6 +326,23 @@ body {
     object-position: center 68%;
 }
 
+.hero-photo.full-photo {
+    width: 100%;
+    max-width: 520px;
+    margin-inline: auto;
+}
+
+.hero-photo.full-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 0;
+    transform: none;
+}
+
 .hero-photo.wide img {
     aspect-ratio: 16 / 10;
     object-position: center center;
